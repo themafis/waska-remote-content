@@ -1,0 +1,32 @@
+[
+  {
+    "id": "slot1",
+    "imageUrl": "https://themafis.github.io/waska-remote-content/img/1.png",
+    "target": "tools_whale_track",
+    "enabled": true
+  },
+  {
+    "id": "slot2",
+    "imageUrl": "",
+    "target": "none",
+    "enabled": false
+  },
+  {
+    "id": "slot3",
+    "imageUrl": "",
+    "target": "none",
+    "enabled": false
+  },
+  {
+    "id": "slot4",
+    "imageUrl": "",
+    "target": "none",
+    "enabled": false
+  },
+  {
+    "id": "slot5",
+    "imageUrl": "",
+    "target": "none",
+    "enabled": false
+  }
+]
